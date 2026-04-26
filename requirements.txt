@@ -2,5 +2,5 @@ seaborn
 matplotlib
 numpy
 pandas
-sckit-learn
+scikit-learn
 streamlit
